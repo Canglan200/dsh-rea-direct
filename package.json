@@ -1,0 +1,25 @@
+{
+  "name": "dsh-rea-direct",
+  "version": "0.1.0",
+  "description": "在 DSH 上直连 REA（rea-agents）的桥插件：自带 MCP stdio 客户端管理 rea.mjs mcp 子进程，提供 status/tools/call 三个工具；不依赖 DSH 内置 dsh-mcp-client。已在 Windows + DSH 0.2.2-rc.5 + rea-agents 7.0.0 实测。",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Canglan200/dsh-rea-direct.git"
+  },
+  "keywords": ["dsh", "dsh-plugin", "rea", "rea-agents", "mcp", "reverse-engineering"],
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
